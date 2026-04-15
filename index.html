@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel's Personal Website</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(90deg, #4e54c8, #8f94fb);
+  color: white;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+header p {
+  font-size: 1.1em;
+  margin-top: 5px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background: #555;
+}
+
+nav button {
+  background: #666;
+  border: none;
+  color: white;
+  padding: 14px 22px;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 5px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+nav button:hover {
+  background: #888;
+  transform: scale(1.05);
+}
+
+.section {
+  display: none;
+  padding: 20px;
+}
+
+.active {
+  display: block;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  margin: 30px auto;
+  max-width: 650px;
+}
+
+h2 {
+  color: #4e54c8;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+th {
+  background: #4e54c8;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+tr:hover {
+  background: #d6d6ff;
+  transition: 0.3s;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>All About Me</h1>
+  <p>Welcome to my personal website! :)</p>
+</header>
+
+<nav>
+  <button onclick="showTab('home')">Home</button>
+  <button onclick="showTab('about')">About Me</button>
+  <button onclick="showTab('contact')">My Journey
+
+  </button>
+</nav>
+
+<div id="home" class="section active">
+  <div class="card">
+    <h2>Home</h2>
+    <p>Hello! On this website, you'll get to know more about me, the things I like, and my hobbies hehe.</p>
+    <p>This is only my second time making a website, so if it's too empty or feels too basic, I'm still learning how to code :)</p>
+  </div>
+</div>
+
+<div id="about" class="section">
+  <div class="card">
+    <h2>About Me</h2>
+    <p>HIIII! My full name is Daniel Harvey S. Marcelo but you can call me Harvey or Daniel, whichever you prefer!!!</p>
+    <p>I am 16 years old and was born on May 5, 2009 in Cabanatuan, Nueva Ecija. I live with my parents and two aunts here in the UAE.</p>
+  
+
+    <h2>This Is Me!</h2>
+    <img src="Photo This is Me.jpeg" alt="This is Me">
+
+    <h2>What I Like!</h2>
+    <table>
+      <tr>
+        <th>Category</th>
+        <th>Favorite</th>
+        <th>Hates/Dislikes</th>
+        <th>Comfort Choice</th>
+      </tr>
+      <tr>
+        <td>Movie/Series</td>
+<td><a href="https://www.netflix.com/search?q=the%20walking%20dead&jbv=70177057">The Walking Dead</a></td>
+<td><a href="https://solarmovies.stream/movie/the-sadness-91695/">Sadness</a></td>
+<td><a href="https://www.netflix.com/browse?jbv=81237994">All Of Us Are Dead</a></td>
+      </tr>
+      <tr>
+        <td>Music</td>
+        <td><a href="https://www.youtube.com/watch?v=OK_b2-w0u60">Locked Out Of Heaven by Bruno Mars</a></td>
+        <td><a href="https://www.youtube.com/watch?v=izge-rLlINE">Heather by Conan Gray</a></td>
+        <td><a href="https://www.youtube.com/watch?v=eNMttIx5BWE">Coastline by Hollow Coves</a></td>
+      </tr>
+      <tr>
+        <td>Food</td>
+        <td><a href="https://www.youtube.com/watch?v=pnPOODw7hc4">Pork Sisig</a></td>
+        <td>Dark Chocolate</td>
+        <td>Ice Cream</td>
+      </tr>
+      <tr>
+        <td>Color</td>
+        <td>Black/White/Blue</td>
+        <td>Yellow</td>
+        <td>Black</td>
+      </tr>
+      <tr>
+        <td>Games</td>
+        <td><a href="https://hsr.hoyoverse.com/en-us/">Honkai Star Rail</a></td>
+        <td>Mobile Legends</td>
+        <td><a href="https://genshin.hoyoverse.com/en/home">Genshin Impact</a></td>
+      </tr>
+    </table>
+    <h2>My Hobbies and My Favorite Moments </h2>
+    <a href="nextpage.html" style="padding:10px 20px; background:#4e54c8; color:white; text-decoration:none; border-radius:8px;">Go to Next Page</a>
+  </div>
+</div>
+
+<div id="contact" class="section">
+  <div class="card">
+    <h2>My Journey</h2>
+    <p>HIII IN THIS PART OF MY WEBSITE YOU'LL GET TO KNOW AND SEE MY JOURNEY AS A GRADE 11 STUDENT!!!! :)</p>
+
+    <a href="journey.html" 
+       style="display:inline-block; margin-top:15px; padding:10px 20px; background:#4e54c8; color:white; text-decoration:none; border-radius:8px;">
+       Click Here To Go To Next Page
+    </a>
+
+  </div>
+</div>
+
+<script>
+function showTab(tabId) {
+  const sections = document.querySelectorAll('.section');
+  sections.forEach(section => section.classList.remove('active'));
+  document.getElementById(tabId).classList.add('active');
+}
+</script>
+
+</body>
+</html>
+
+
+
+
